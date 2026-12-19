@@ -11,8 +11,6 @@ const styles = StyleSheet.create({
     fontSize: 24,
     fontWeight: 'bold',
     textAlign: 'center',
-    borderWidth: 1,
-    borderRadius: 4,
     margin: 6,
     padding: 6,
   },
@@ -30,14 +28,24 @@ const styles = StyleSheet.create({
     padding: 8,
     fontSize: 22,
   },
-    row: {
+  row: {
     flexDirection: 'row',
     alignItems: 'center',
     textAlign: 'center',
     borderRadius: 5,
-    padding: 16,
-    marginBottom: 6,
-  }
+    paddingTop: 4,
+    paddingBottom: 0,
+    paddingLeft: 16,
+    paddingRight: 16,
+    marginBottom: 0,
+  },
+  description: {
+    textAlign: 'center',
+    alignItems: 'center',
+    padding: 6,
+    fontSize: 12,
+    color: 'grey'
+    }
 });
 
 export default styles
