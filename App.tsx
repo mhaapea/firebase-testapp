@@ -39,7 +39,7 @@ export default function App() {
       })
 
       setMessages(rows)
-      
+
     }, (err) => {
       console.error("OnSnapshot error", err)
     })
@@ -85,6 +85,7 @@ export default function App() {
         />
         <Button title ="LISÄÄ" onPress={handleSend} />
       </View>
+      <Text style={styles.description}>Paina esinettä poistaaksesi sen</Text>
         {messages.map((message, index) => (
           <Pressable key = {message.id} onPress={() => handleDelete(message.id)}>
           <Text key={index} style={styles.text}>{message.text}</Text>
